@@ -468,5 +468,9 @@ export const INVITADOS = [
     fullName: "Sr. Nicolas Gutierrez & Familia",
     customNote: NOTA_AMIGOS
   },
-
+  {
+    id: 84,
+    fullName: "Sra. Monica Mallamas & Familia",
+    customNote: NOTA_AMIGOS
+  },
 ];
