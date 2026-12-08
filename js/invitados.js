@@ -475,7 +475,7 @@ export const INVITADOS = [
   },
   {
     id: 85,
-    fullName: "Sr. Habraham Villegas",
+    fullName: "Sr. Habraham Villegas & Familia",
     customNote: NOTA_AMIGOS
   }
 ];
